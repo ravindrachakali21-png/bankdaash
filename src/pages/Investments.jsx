@@ -120,7 +120,7 @@ const statsCards = [
   },
 ];
 
-const formatYAxis = (value) => `$${(value / 1000).toFixed(0)},000`;
+
 
 const Investments = () => {
   return (
